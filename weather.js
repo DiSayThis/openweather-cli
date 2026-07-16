@@ -33,7 +33,7 @@ const saveCity = async (city) => {
 const getForcast = async () => {
   try {
     const city = process.env?.CITY ?? (await getKeyValue(TOKEN_DICTIONARY.city));
-    const weather = await getWeather(process.env?.CITY ?? "moscow");
+    const weather = await getWeather(city ?? "moscow");
     printWeather(weather, getIcon(weather.weather[0].icon));
   } catch (e) {
     if (e?.response?.status === 404) {

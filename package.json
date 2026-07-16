@@ -3,13 +3,19 @@
   "version": "1.0.0",
   "description": "CLI app for getting weather from https://openweathermap.org/",
   "main": "weather.js",
+  "files": [
+    "weather.js",
+    "helpers",
+    "services",
+    "assets"
+  ],
   "bin": {
     "weather": "weather.js"
   },
   "type": "module",
   "scripts": {
     "start": "node weather.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "keywords": [
     "cli",
