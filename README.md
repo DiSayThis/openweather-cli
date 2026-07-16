@@ -1,18 +1,29 @@
-<h1 align="center">
-	<img width="320" src="assets/img/logo.svg" alt="Open Weather">
-</h1>
+# OpenWeather CLI
 
-## openweather-cli
+CLI-приложение для получения погоды через [OpenWeather API](https://openweathermap.org/).
 
-CLI app for getting weather from api https://openweathermap.org/
+Перед использованием зарегистрируйтесь в OpenWeather и получите API key. Токен можно передать в конфигурацию утилиты.
 
-Before using cli, register on [OpenWeather](https://openweathermap.org/) and copy your API_KEY, it will be your token.
+## Установка
 
-## Options
+```bash
+npm install
+```
 
-Weather-CLI saves settings in a configuration file in the OS home directory.
-CLI supports TOKEN and CITY env variables.
+## Запуск
 
-- -h - help description
-- -t - set token from api https://openweathermap.org/ in config file
-- -s - set city in config file
+```bash
+npm start
+```
+
+## Параметры
+
+Утилита хранит настройки в конфигурационном файле в домашнем каталоге пользователя. Также поддерживаются переменные окружения `TOKEN` и `CITY`.
+
+- `-h` — показать справку.
+- `-t` — сохранить токен OpenWeather API в конфигурации.
+- `-s` — сохранить город в конфигурации.
+
+## Ограничения
+
+Репозиторий является небольшим supporting-проектом. В нём пока нет автоматических тестов и CI.
